@@ -1,8 +1,8 @@
-<img src="https://github.com/chinese-zodiac-dev/.github/raw/main/profile/images/zodiac.svg" width="100%" alt="十二生肖：鼠牛虎兔龙蛇马羊猴鸡狗猪">
+<img src="https://chinese-zodiac-dev.github.io/images/zodiac.svg" width="100%" alt="十二生肖：鼠牛虎兔龙蛇马羊猴鸡狗猪">
 
 一个生肖，一个工具。
 
-<a href="https://chinese-zodiac-dev.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/chinese-zodiac-dev/.github/raw/main/profile/images/rooster-dark.svg"><img src="https://github.com/chinese-zodiac-dev/.github/raw/main/profile/images/rooster-light.svg" width="360" alt="rooster：看好几台 Linux 机器的监控，测试中"></picture></a>
+<a href="https://chinese-zodiac-dev.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://chinese-zodiac-dev.github.io/images/rooster-dark.svg"><img src="https://chinese-zodiac-dev.github.io/images/rooster-light.svg" width="360" alt="rooster：看好几台 Linux 机器的监控，测试中"></picture></a>
 
 ## 安装 rooster-agent
 
